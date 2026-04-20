@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GALENOS TOURS C.A</title>
+<style>
+:root{
+  --primary:#0aa6a6;
+  --secondary:#ffb703;
+  --dark:#073b4c;
+  --light:#f1faee;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+body{
+  background:linear-gradient(to bottom right,#0aa6a6,#90e0ef);
+  color:var(--dark);
+}
+header{
+  padding:20px;
+  text-align:center;
+  background:rgba(255,255,255,0.2);
+  backdrop-filter:blur(10px);
+}
+h1{font-size:2.2rem;}
+nav{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:10px;
+}
+nav button{
+  padding:10px 15px;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+  background:var(--secondary);
+  color:#000;
+  font-weight:bold;
+}
+.hero{
+  text-align:center;
+  padding:60px 20px;
+  color:white;
+}
+.hero h2{font-size:2rem;}
+.section{
+  max-width:1000px;
+  margin:20px auto;
+  background:rgba(255,255,255,0.85);
+  padding:20px;
+  border-radius:15px;
+}
+.section h3{margin-bottom:10px;}
+.card{
+  background:white;
+  padding:15px;
+  margin:10px 0;
+  border-radius:10px;
+  cursor:pointer;
+  border-left:5px solid var(--primary);
+}
+.card-content{
+  display:none;
+  padding-top:10px;
+}
+footer{
+  text-align:center;
+  padding:20px;
+  color:white;
+}
+.lang-switch{
+  position:fixed;
+  top:10px;
+  right:10px;
+}
+.lang-switch button{
+  margin-left:5px;
+  padding:5px 10px;
+}
+input,select{
+  padding:8px;
+  width:100%;
+  margin-top:5px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+</style>
+</head>
+<body>
+
+<div class="lang-switch">
+<button onclick="setLang('es')">ES</button>
+<button onclick="setLang('en')">EN</button>
+</div>
+
+<header>
+  <h1>GALENO
